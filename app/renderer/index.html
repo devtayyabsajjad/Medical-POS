@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Al Sadiq Medical Store POS</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.8.2/jspdf.plugin.autotable.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>AL Sadiq Medical Store</h1>
+    <nav>
+      <a href="#/dashboard">Dashboard</a>
+      <a href="#/products">Inventory</a>
+      <a href="#/suppliers">Suppliers</a>
+      <a href="#/purchases">Purchases</a>
+      <a href="#/sales">Sales (POS)</a>
+      <a href="#/returns">Returns</a>
+      <a href="#/reports">Reports</a>
+      <a href="#/settings">Settings</a>
+    </nav>
+  </header>
+
+  <main id="app"></main>
+  <!-- Non-blocking toast container for status/warnings -->
+  <div id="app-toast" aria-live="polite" style="position:fixed; right:16px; bottom:16px; display:flex; flex-direction:column; gap:8px; z-index:99999; pointer-events:none;"></div>
+  <script src="app.js"></script>
+</body>
+</html>

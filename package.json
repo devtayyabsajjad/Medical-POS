@@ -1,0 +1,52 @@
+{
+    "name": "medical-store-pos",
+    "version": "1.0.0",
+    "description": "Medical Store POS desktop app (Electron + SQLite)",
+    "main": "app/main/main.js",
+    "author": "",
+    "license": "MIT",
+    "scripts": {
+        "start": "electron .",
+        "dev": "NODE_ENV=development electron .",
+        "pack": "electron-builder --dir",
+        "dist": "electron-builder"
+    },
+    "dependencies": {
+        "better-sqlite3": "^12.2.0",
+        "date-fns": "^3.6.0",
+        "uuid": "^9.0.1",
+        "jspdf": "^2.5.1",
+        "jspdf-autotable": "^3.8.2"
+    },
+    "devDependencies": {
+        "@electron/rebuild": "^3.7.2",
+        "electron": "^31.3.0",
+        "electron-builder": "^24.13.3",
+        "electron-rebuild": "^3.2.9"
+    },
+    "build": {
+        "appId": "com.alsadiqmedical.medicalstorepos",
+        "productName": "Al Sadiq Medical Store POS",
+        "files": [
+            "app/**/*",
+            "assets/**/*",
+            "package.json"
+        ],
+        "extraResources": [
+            {
+                "from": "app/main/schema.sql",
+                "to": "schema.sql"
+            }
+        ],
+        "win": {
+            "target": [
+                "nsis"
+            ],
+            "icon": "assets/logo.png"
+        },
+        "nsis": {
+            "oneClick": false,
+            "allowToChangeInstallationDirectory": true
+        }
+    }
+}
