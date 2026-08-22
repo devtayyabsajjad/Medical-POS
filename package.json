@@ -14,13 +14,13 @@
     "dependencies": {
         "better-sqlite3": "^12.2.0",
         "date-fns": "^3.6.0",
-        "uuid": "^9.0.1",
-        "jspdf": "^2.5.1",
+        "uuid": "^14.0.2",
+        "jspdf": "^4.2.1",
         "jspdf-autotable": "^3.8.2"
     },
     "devDependencies": {
         "@electron/rebuild": "^3.7.2",
-        "electron": "^31.3.0",
+        "electron": "^43.4.1",
         "electron-builder": "^24.13.3",
         "electron-rebuild": "^3.2.9"
     },
